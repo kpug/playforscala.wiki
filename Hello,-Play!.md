@@ -25,3 +25,12 @@
   - JSON is a first class citizen
   - Websockets, Comet, EventSource
   - Extensive NoSQL & Big Data Support
+
+#### HTTP 메소드 활용
+ - 하나의 URL로 다른 API에 매핑할 수 있음
+  - GET /product
+  - PUT /product
+  - DELETE /product
+ - /updateProductDetails와 같은 방식이 아닌
+ - 개발자가 RESTful한 URL을 설계할 수 있도록 지원
+  - 위와 같은 방식으로 route 파일에서 정의
