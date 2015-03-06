@@ -1,3 +1,5 @@
+### Overview
+***
 #### 플레이는 높은 생산성을 원하는 '웹 개발자'를 위한 웹 프레임워크
  - Play1.x는 자바로 작성되었지만 Play2버전은 스칼라로 작성됨
  - 스칼라 웹 개발을 할 수 있도록 한 프레임워크 + 타입 안정성까지 향상
@@ -41,5 +43,19 @@
 #### 타입 세이프한 웹 개발
  - HTTP 라우팅 파일, 스칼라 뷰 템플릿 매개변수는 스칼라 타입으로 매핑됨
 
-#### Hello world!
- -
+### Hello world!
+***
+ 
+#### 설치, 실행
+  - 추가 예정
+
+#### Hello world
+  - 콘솔에 activator new 명령어를 통해서 애플리케이션 생성  
+   - $ activator new PlayForScala play-scala
+  - 생성된 프로젝트 폴더로 이동하여 activator 실행
+   - $ cd PlayForScala
+   - $ activator
+  - activator 콘솔에서 run 명령어를 통해서 플레이 애플리케이션 실행
+  - 9000번 포트로 웹 서버 실행
+   - http://localhost:9000 에서 웰컴 페이지 확인
+  
