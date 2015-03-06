@@ -13,10 +13,12 @@
 
 > Play is based on a lightweight, stateless, web-friendly architecture and features predictable and minimal resource consumption (CPU, memory, threads) for highly-scalable applications thanks to its reactive model, based on Iteratee IO.
 
-#### 생산성이 높은 이유
+#### 높은 생산성, 간결함 (개발 속도 향상)
  - 풀스택 웹 프레임워크
   - 검증된 라이브러리 사용 방법을 문서화해서 제공
- - 웹 브라우저 리로딩 시 변경된 코드 바로 확인
+ - 복잡한 설정 없이 바로 페이지 생성할 수 있음
+ - 변경된 코드도 별도의 배포과정 없이 웹 브라우저에서 바로 확인
+ - Netty 서버를 내장하고 있음 (별도의 외부 서버 설정 불필요)
  - 선언적인 애플리케이션 URL 설정
  - HTTP 와 스칼라 API의 타입세이프한 매핑
  - 모던 웹, 모바일 지원
@@ -33,4 +35,11 @@
   - DELETE /product
  - /updateProductDetails와 같은 방식이 아닌
  - 개발자가 RESTful한 URL을 설계할 수 있도록 지원
-  - 위와 같은 방식으로 route 파일에서 정의
+  - 위와 같은 방식으로 routes 파일에서 정의
+
+
+#### 타입 세이프한 웹 개발
+ - HTTP 라우팅 파일, 스칼라 뷰 템플릿 매개변수는 스칼라 타입으로 매핑됨
+
+#### Hello world!
+ -
