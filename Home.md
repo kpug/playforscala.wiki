@@ -1,5 +1,3 @@
-Welcome to the playforscala wiki!
+Welcome to the PlayForScala wiki!
 
-
-
-* [20150304 - Chapter1 스터디 내용정리]
+ - [Hello, Play](../Hello,-Play!)
