@@ -1,6 +1,7 @@
 #### 플레이는 높은 생산성을 원하는 '웹 개발자'를 위한 웹 프레임워크
- - Play1.x는 자바로 작성되었지만 Play2버전은 스칼라로 작성됨.
+ - Play1.x는 자바로 작성되었지만 Play2버전은 스칼라로 작성됨
  - 스칼라 웹 개발을 할 수 있도록 한 프레임워크 + 타입 안정성까지 향상
+ - JVM에서 동작하고 자바를 지원하지만 자바EE 기반이 아님
 
 #### 플레이 공식 사이트 플레이 소개 (https://www.playframework.com)
  - 생산성 높은 모던 웹 프레임워크
@@ -12,3 +13,15 @@
 
 > Play is based on a lightweight, stateless, web-friendly architecture and features predictable and minimal resource consumption (CPU, memory, threads) for highly-scalable applications thanks to its reactive model, based on Iteratee IO.
 
+#### 생산성이 높은 이유
+ - 풀스택 웹 프레임워크
+  - 검증된 라이브러리 사용 방법을 문서화해서 제공
+ - 웹 브라우저 리로딩 시 변경된 코드 바로 확인
+ - 선언적인 애플리케이션 URL 설정
+ - HTTP 와 스칼라 API의 타입세이프한 매핑
+ - 모던 웹, 모바일 지원
+  - RESTful by default
+  - Asset Compiler for CoffeeScript, LESS, etc
+  - JSON is a first class citizen
+  - Websockets, Comet, EventSource
+  - Extensive NoSQL & Big Data Support
