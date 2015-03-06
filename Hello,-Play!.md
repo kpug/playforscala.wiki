@@ -46,10 +46,22 @@
 ### Hello world!
 ***
  
-#### 설치, 실행
+#### 플레이 설치
   - 추가 예정
 
-#### Hello world
+#### 플레이 애플리케이션 구조
+프로젝트 폴더별 역할
+  - app — 애플리케이션 소스 코드
+   - controller (스칼라 메서드)
+   - view (스칼라 뷰 템플릿으로 html로 변환되는 파일들)
+  - conf — 설정 파일과 데이터
+   - application.conf (애플리케이션 설정)
+   - routes (HTTP URL과 스칼라 메소드 매핑)
+  - project — 프로젝트 빌드 스크립트
+  - public — 공개적으로 접근 가능한 정적 파일
+  - test — 자동화된 테스트
+
+#### 플레이 애플리케이션 실행
   - 콘솔에 activator new 명령어를 통해서 애플리케이션 생성  
    - $ activator new PlayForScala play-scala
   - 생성된 프로젝트 폴더로 이동하여 activator 실행
@@ -58,4 +70,6 @@
   - activator 콘솔에서 run 명령어를 통해서 플레이 애플리케이션 실행
   - 9000번 포트로 웹 서버 실행
    - http://localhost:9000 에서 웰컴 페이지 확인
+
+
   
