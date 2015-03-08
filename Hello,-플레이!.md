@@ -43,8 +43,9 @@
  - HTTP 라우팅 파일, 스칼라 뷰 템플릿 매개변수는 스칼라 타입으로 매핑됨
 
 #### 플레이 설치
-  - OSX : play Download -> /etc/paths에 다운받은 activator 경로 추가
-  - Windows : 
+  - OSX : play Download -> /etc/paths 다운받은 activator 경로 추가
+  - Windows : play Download -> 환경변수 path에 내용 추가
+    (;윈도우의 경우 jdk를 별도 설치해야 합니다.)
 
 #### 플레이 애플리케이션 생성/실행
   - 콘솔에 activator new 명령어를 통해서 애플리케이션 생성  
